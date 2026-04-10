@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+
+<style>
+body {font-family:Segoe UI;margin:0;background:#f5f5f0;color:#2f3e2f;}
+header{background:#556b2f;color:white;text-align:center;padding:20px;}
+nav{background:#6b8e23;padding:10px;text-align:center;}
+nav a{color:white;margin:15px;text-decoration:none;}
+.section{padding:40px;text-align:center;}
+input, textarea{width:250px;padding:10px;margin:5px;}
+button{background:#556b2f;color:white;padding:10px 20px;border:none;}
+footer{background:#2f3e2f;color:white;text-align:center;padding:15px;}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Contact Us</h1>
+<p>Let’s Design Your Dream Space</p>
+</header>
+
+<nav>
+<a href="/">Home</a>
+<a href="/services/">Services</a>
+<a href="/portfolio/">Portfolio</a>
+<a href="/contact/">Contact</a>
+</nav>
+
+<div class="section">
+<h2>Get In Touch</h2>
+<p>
+Have a project in mind? Reach out to us and let’s create something beautiful together.
+</p>
+
+<form method="POST">
+{% csrf_token %}
+<input type="text" name="name" placeholder="Your Name" required><br>
+<input type="email" name="email" placeholder="Your Email" required><br>
+<textarea name="message" placeholder="Your Message" required></textarea><br>
+<button type="submit">Send Message</button>
+</form>
+
+<p>Email: heavenlytouch@gmail.com</p>
+<p>Phone: +91 9876543210</p>
+<p>Location: Mumbai, India</p>
+
+</div>
+
+<footer>
+We Bring Your Vision to Life 💚
+</footer>
+
+</body>
+</html>
