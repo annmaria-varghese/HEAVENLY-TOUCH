@@ -11,6 +11,5 @@ import os
 
 from django.core.wsgi import get_wsgi_application
 
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'heavenly_touch.settings')
-
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'heavenly_touch.heavenly_touch.settings')
 application = get_wsgi_application()
