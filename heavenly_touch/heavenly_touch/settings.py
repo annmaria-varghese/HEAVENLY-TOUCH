@@ -67,7 +67,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'web: gunicorn heavenly_touch.wsgi:application'
+WSGI_APPLICATION = 'heavenly_touch.wsgi.application'
 
 
 # Database
