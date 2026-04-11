@@ -1,1 +1,1 @@
-web: gunicorn heavenly_touch.heavenly_touch.wsgi
+web: gunicorn heavenly_touch.wsgi:application
